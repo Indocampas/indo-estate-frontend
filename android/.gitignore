@@ -1,0 +1,11 @@
+
+/.gradle
+/captures/
+/local.properties
+GeneratedPluginRegistrant.java
+.cxx/
+
+# Android signing secrets - NEVER UPLOAD
+key.properties
+**/*.keystore
+**/*.jks
